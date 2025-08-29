@@ -1,0 +1,8 @@
+import api from "./api.service";
+
+export const gettingUser = async () => {
+  const res = await api.get("/users/me");
+  if (res.status != 200) return { ok: false, message: res.data.message };
+
+  return { ok: true, user: res.data.user };
+};

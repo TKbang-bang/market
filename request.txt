@@ -1,0 +1,17 @@
+4. E-commerce API (Carrito + Pedidos + Pasarela de Pago Falsa)
+
+Stack: Node.js, TypeScript, Express, PostgreSQL/MySQL, Sequelize
+
+Características:
+
+CRUD de productos con imágenes (Cloudinary o S3).
+
+Carrito de compras persistente.
+
+Procesamiento de pedidos con estados (pendiente, pagado, enviado).
+
+Fake checkout con Stripe Sandbox o PayPal Sandbox.
+
+Soft delete de productos.
+
+Lo que demuestra: diseño de sistemas complejos, integraciones externas (pagos, storage).

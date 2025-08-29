@@ -1,0 +1,77 @@
+.home {
+  background-color: #eeeeee;
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  grid-template-rows: repeat(10, 1fr);
+  gap: 1rem;
+  width: 100vw;
+  height: 100vh;
+
+  & header {
+    grid-column: 1/11;
+    grid-row: 1/2;
+    background-color: #fff;
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+    & button {
+      border-radius: 0.3rem;
+      border: none;
+      background-color: #a92971;
+      color: #fff;
+      cursor: pointer;
+      font-size: 1rem;
+      padding: 0.5rem 1rem;
+    }
+  }
+
+  & nav {
+    grid-column: 1/4;
+    grid-row: 2/11;
+    background-color: #fff;
+
+    & ul {
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+      width: 100%;
+      padding: 0.5rem;
+
+      & li {
+        width: 100%;
+        height: 3rem;
+
+        & a {
+          padding-left: 1.5rem;
+          border-radius: 0.3rem;
+          width: 100%;
+          height: 100%;
+          display: flex;
+          align-items: center;
+          text-decoration: none;
+          color: #000;
+          background-color: #eeeeee;
+          transition: all 0.2s;
+
+          &:hover {
+            background-color: #d3d3d3;
+            /* color: #; */
+          }
+
+          &.active {
+            background-color: #d3d3d3;
+            /* color: #fff; */
+          }
+        }
+      }
+    }
+  }
+
+  & main {
+    grid-column: 4/11;
+    grid-row: 2/11;
+    background-color: #fff;
+  }
+}
